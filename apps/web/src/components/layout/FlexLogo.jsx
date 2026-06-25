@@ -4,7 +4,7 @@ export default function FlexLogo({ className = '' }) {
       viewBox="0 0 160 60"
       xmlns="http://www.w3.org/2000/svg"
       className={className}
-      aria-label="FLEX Live Sessions"
+      aria-label="FLEX Scaperoom"
     >
       <defs>
         <linearGradient id="g1" x1="0%" y1="0%" x2="0%" y2="100%">
